@@ -2,6 +2,8 @@
 
 Public overview of how Maigifts builds and operates AI-assisted commerce software for corporate gifting and customized merchandise.
 
+Built on ShopXO with extensive custom development for Maigifts' corporate-gifting storefront, internal ERP, and operations workflows. ShopXO provides the commerce foundation; the ERP, custom-order, payment-flow, product-data, and automation layers described here are our secondary development.
+
 Live site: https://www.maigifts.cn
 
 ## What we build
